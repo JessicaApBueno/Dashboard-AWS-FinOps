@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Datasets
+data/
+*.csv
+*.csv.gz
+*.parquet
+*.gz
+
+# Secrets and credentials
+.env
+.env.*
+!.env.example
+.aws/
+credentials
+*.pem
+*.key
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfvars.json
+crash.log
+*.tfplan
+
+# IDE and operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

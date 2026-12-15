@@ -1,0 +1,77 @@
+Iniciando Data Profiling...
+Processados: 1,000,000 registros
+Processados: 2,000,000 registros
+Processados: 3,000,000 registros
+Processados: 4,000,000 registros
+Processados: 5,000,000 registros
+
+=== FOCUS - DATA PROFILING ===
+Dataset: focus_data_table.csv.gz
+Total de registros: 5,488,359
+Registros estruturalmente invalidos: 0
+Provedores identificados: 4
+
+==================================================
+PROVEDOR: 'AWS'
+Registros: 5,181,336
+Representatividade: 94.4059%
+
+Moedas:
+  'USD': 5,181,336
+
+Periodos de faturamento:
+  2024-09-01 00:00:00 -> 2024-10-01 00:00:00: 5,181,336
+
+Categorias de cobranca:
+  'Usage': 5,163,211
+  'Credit': 17,334
+  'Tax': 515
+  'Purchase': 276
+
+==================================================
+PROVEDOR: 'Microsoft'
+Registros: 270,492
+Representatividade: 4.9285%
+
+Moedas:
+  'USD': 270,492
+
+Periodos de faturamento:
+  2024-09-01 00:00:00 -> 2024-10-01 00:00:00: 270,492
+
+Categorias de cobranca:
+  'Usage': 270,490
+  'Purchase': 2
+
+==================================================
+PROVEDOR: 'Oracle'
+Registros: 36,416
+Representatividade: 0.6635%
+
+Moedas:
+  'USD': 36,189
+  '': 227
+
+Periodos de faturamento:
+  2024-09-01 00:00:00 -> 2024-10-01 00:00:00: 34,375
+  2024-10-01 00:00:00 -> 2024-11-01 00:00:00: 2,041
+
+Categorias de cobranca:
+  'Usage': 23,676
+  'Adjustment': 12,740
+
+==================================================
+PROVEDOR: 'Google Cloud'
+Registros: 115
+Representatividade: 0.0021%
+
+Moedas:
+  'USD': 115
+
+Periodos de faturamento:
+  2024-03-01 08:00:00 -> 2024-03-31 07:00:00: 115
+
+Categorias de cobranca:
+  'usage': 115
+
+Tempo de processamento: 45.08s

@@ -1,0 +1,342 @@
+Iniciando Financial Reconciliation...
+Processados: 1,000,000 registros
+Processados: 2,000,000 registros
+Processados: 3,000,000 registros
+Processados: 4,000,000 registros
+Processados: 5,000,000 registros
+
+=== FOCUS - FINANCIAL RECONCILIATION ===
+Dataset: focus_data_table.csv.gz
+Records: 5,488,359
+Malformed: 0
+
+=================================================================
+BY_PERIOD
+
+Provider: AWS
+Currency: USD
+Period: 2024-09-01 00:00:00 -> 2024-10-01 00:00:00
+Records: 5,181,336
+  BilledCost: 31,144.93 [COMPLETE]
+  EffectiveCost: 1,992.28 [COMPLETE]
+  ListCost: 33,777.03 [COMPLETE]
+  ContractedCost: 2,557.28 [COMPLETE]
+  ListCost_minus_EffectiveCost: 31,784.75 [COMPLETE]
+  BilledCost_minus_EffectiveCost: 29,152.65 [COMPLETE]
+
+Provider: Google Cloud
+Currency: USD
+Period: 2024-03-01 08:00:00 -> 2024-03-31 07:00:00
+Records: 115
+  BilledCost: 3.11 [COMPLETE]
+  EffectiveCost: 0.00 [COMPLETE]
+  ListCost: 3.11 [COMPLETE]
+  ContractedCost: 0.00 [COMPLETE]
+  ListCost_minus_EffectiveCost: 3.11 [COMPLETE]
+  BilledCost_minus_EffectiveCost: 3.11 [COMPLETE]
+
+Provider: Microsoft
+Currency: USD
+Period: 2024-09-01 00:00:00 -> 2024-10-01 00:00:00
+Records: 270,492
+  BilledCost: 70,846.09 [COMPLETE]
+  EffectiveCost: 72,006.16 [COMPLETE]
+  ListCost: 70,808.29 [COMPLETE]
+  ContractedCost: 70,791.18 [COMPLETE]
+  ListCost_minus_EffectiveCost: -1,197.87 [COMPLETE]
+  BilledCost_minus_EffectiveCost: -1,160.07 [COMPLETE]
+
+Provider: Oracle
+Currency: UNKNOWN_CURRENCY
+Period: 2024-09-01 00:00:00 -> 2024-10-01 00:00:00
+Records: 209
+  BilledCost: 0.00 [COMPLETE]
+  EffectiveCost: 0.00 [COMPLETE]
+  ListCost: 0.00 [COMPLETE]
+  ContractedCost: N/A [INCOMPLETE]
+    Missing: 209 | Invalid: 0
+  ListCost_minus_EffectiveCost: 0.00 [COMPLETE]
+  BilledCost_minus_EffectiveCost: 0.00 [COMPLETE]
+
+Provider: Oracle
+Currency: UNKNOWN_CURRENCY
+Period: 2024-10-01 00:00:00 -> 2024-11-01 00:00:00
+Records: 18
+  BilledCost: 0.00 [COMPLETE]
+  EffectiveCost: 0.00 [COMPLETE]
+  ListCost: 0.00 [COMPLETE]
+  ContractedCost: N/A [INCOMPLETE]
+    Missing: 18 | Invalid: 0
+  ListCost_minus_EffectiveCost: 0.00 [COMPLETE]
+  BilledCost_minus_EffectiveCost: 0.00 [COMPLETE]
+
+Provider: Oracle
+Currency: USD
+Period: 2024-09-01 00:00:00 -> 2024-10-01 00:00:00
+Records: 34,166
+  BilledCost: 1,030.77 [COMPLETE]
+  EffectiveCost: 850.00 [COMPLETE]
+  ListCost: 384.60 [INCOMPLETE]
+    Missing: 238 | Invalid: 0
+  ContractedCost: N/A [INCOMPLETE]
+    Missing: 34,166 | Invalid: 0
+  ListCost_minus_EffectiveCost: -465.40 [INCOMPLETE]
+    Missing: 238 | Invalid: 0
+  BilledCost_minus_EffectiveCost: 180.77 [COMPLETE]
+
+Provider: Oracle
+Currency: USD
+Period: 2024-10-01 00:00:00 -> 2024-11-01 00:00:00
+Records: 2,023
+  BilledCost: 96.82 [COMPLETE]
+  EffectiveCost: 75.00 [COMPLETE]
+  ListCost: 43.09 [INCOMPLETE]
+    Missing: 21 | Invalid: 0
+  ContractedCost: N/A [INCOMPLETE]
+    Missing: 2,023 | Invalid: 0
+  ListCost_minus_EffectiveCost: -31.91 [INCOMPLETE]
+    Missing: 21 | Invalid: 0
+  BilledCost_minus_EffectiveCost: 21.82 [COMPLETE]
+
+=================================================================
+BY_CATEGORY
+
+Provider: AWS
+Currency: USD
+Period: 2024-09-01 00:00:00 -> 2024-10-01 00:00:00
+Category: Credit
+Records: 17,334
+  BilledCost: -79,444.09 [COMPLETE]
+  EffectiveCost: -78,898.00 [COMPLETE]
+  ListCost: -79,410.24 [COMPLETE]
+  ContractedCost: -78,898.00 [COMPLETE]
+
+Provider: AWS
+Currency: USD
+Period: 2024-09-01 00:00:00 -> 2024-10-01 00:00:00
+Category: Purchase
+Records: 276
+  BilledCost: 156.46 [COMPLETE]
+  EffectiveCost: 0.00 [COMPLETE]
+  ListCost: 156.46 [COMPLETE]
+  ContractedCost: 135.00 [COMPLETE]
+
+Provider: AWS
+Currency: USD
+Period: 2024-09-01 00:00:00 -> 2024-10-01 00:00:00
+Category: Tax
+Records: 515
+  BilledCost: 179.13 [COMPLETE]
+  EffectiveCost: 180.00 [COMPLETE]
+  ListCost: 179.13 [COMPLETE]
+  ContractedCost: 180.00 [COMPLETE]
+
+Provider: AWS
+Currency: USD
+Period: 2024-09-01 00:00:00 -> 2024-10-01 00:00:00
+Category: Usage
+Records: 5,163,211
+  BilledCost: 110,253.42 [COMPLETE]
+  EffectiveCost: 80,710.28 [COMPLETE]
+  ListCost: 112,851.68 [COMPLETE]
+  ContractedCost: 81,140.28 [COMPLETE]
+
+Provider: Google Cloud
+Currency: USD
+Period: 2024-03-01 08:00:00 -> 2024-03-31 07:00:00
+Category: Usage
+Records: 115
+  BilledCost: 3.11 [COMPLETE]
+  EffectiveCost: 0.00 [COMPLETE]
+  ListCost: 3.11 [COMPLETE]
+  ContractedCost: 0.00 [COMPLETE]
+
+Provider: Microsoft
+Currency: USD
+Period: 2024-09-01 00:00:00 -> 2024-10-01 00:00:00
+Category: Purchase
+Records: 2
+  BilledCost: 41.28 [COMPLETE]
+  EffectiveCost: 0.00 [COMPLETE]
+  ListCost: 0.00 [COMPLETE]
+  ContractedCost: 0.00 [COMPLETE]
+
+Provider: Microsoft
+Currency: USD
+Period: 2024-09-01 00:00:00 -> 2024-10-01 00:00:00
+Category: Usage
+Records: 270,490
+  BilledCost: 70,804.81 [COMPLETE]
+  EffectiveCost: 72,006.16 [COMPLETE]
+  ListCost: 70,808.29 [COMPLETE]
+  ContractedCost: 70,791.18 [COMPLETE]
+
+Provider: Oracle
+Currency: UNKNOWN_CURRENCY
+Period: 2024-09-01 00:00:00 -> 2024-10-01 00:00:00
+Category: Usage
+Records: 209
+  BilledCost: 0.00 [COMPLETE]
+  EffectiveCost: 0.00 [COMPLETE]
+  ListCost: 0.00 [COMPLETE]
+  ContractedCost: N/A [INCOMPLETE]
+    Missing: 209 | Invalid: 0
+
+Provider: Oracle
+Currency: UNKNOWN_CURRENCY
+Period: 2024-10-01 00:00:00 -> 2024-11-01 00:00:00
+Category: Usage
+Records: 18
+  BilledCost: 0.00 [COMPLETE]
+  EffectiveCost: 0.00 [COMPLETE]
+  ListCost: 0.00 [COMPLETE]
+  ContractedCost: N/A [INCOMPLETE]
+    Missing: 18 | Invalid: 0
+
+Provider: Oracle
+Currency: USD
+Period: 2024-09-01 00:00:00 -> 2024-10-01 00:00:00
+Category: Adjustment
+Records: 12,740
+  BilledCost: 0.00 [COMPLETE]
+  EffectiveCost: 0.00 [COMPLETE]
+  ListCost: 0.00 [COMPLETE]
+  ContractedCost: N/A [INCOMPLETE]
+    Missing: 12,740 | Invalid: 0
+
+Provider: Oracle
+Currency: USD
+Period: 2024-09-01 00:00:00 -> 2024-10-01 00:00:00
+Category: Usage
+Records: 21,426
+  BilledCost: 1,030.77 [COMPLETE]
+  EffectiveCost: 850.00 [COMPLETE]
+  ListCost: 384.60 [INCOMPLETE]
+    Missing: 238 | Invalid: 0
+  ContractedCost: N/A [INCOMPLETE]
+    Missing: 21,426 | Invalid: 0
+
+Provider: Oracle
+Currency: USD
+Period: 2024-10-01 00:00:00 -> 2024-11-01 00:00:00
+Category: Usage
+Records: 2,023
+  BilledCost: 96.82 [COMPLETE]
+  EffectiveCost: 75.00 [COMPLETE]
+  ListCost: 43.09 [INCOMPLETE]
+    Missing: 21 | Invalid: 0
+  ContractedCost: N/A [INCOMPLETE]
+    Missing: 2,023 | Invalid: 0
+
+=================================================================
+BY_TAGS
+
+Provider: AWS
+Currency: USD
+Period: 2024-09-01 00:00:00 -> 2024-10-01 00:00:00
+Tag status: missing
+Records: 1,732,141
+  BilledCost: -71,826.51 [COMPLETE]
+  EffectiveCost: -76,273.72 [COMPLETE]
+  ListCost: -71,769.85 [COMPLETE]
+  ContractedCost: -76,138.72 [COMPLETE]
+
+Provider: AWS
+Currency: USD
+Period: 2024-09-01 00:00:00 -> 2024-10-01 00:00:00
+Tag status: text_present
+Records: 3,449,195
+  BilledCost: 102,971.44 [COMPLETE]
+  EffectiveCost: 78,266.00 [COMPLETE]
+  ListCost: 105,546.88 [COMPLETE]
+  ContractedCost: 78,696.00 [COMPLETE]
+
+Provider: Google Cloud
+Currency: USD
+Period: 2024-03-01 08:00:00 -> 2024-03-31 07:00:00
+Tag status: missing
+Records: 89
+  BilledCost: 2.22 [COMPLETE]
+  EffectiveCost: 0.00 [COMPLETE]
+  ListCost: 2.22 [COMPLETE]
+  ContractedCost: 0.00 [COMPLETE]
+
+Provider: Google Cloud
+Currency: USD
+Period: 2024-03-01 08:00:00 -> 2024-03-31 07:00:00
+Tag status: text_present
+Records: 26
+  BilledCost: 0.89 [COMPLETE]
+  EffectiveCost: 0.00 [COMPLETE]
+  ListCost: 0.89 [COMPLETE]
+  ContractedCost: 0.00 [COMPLETE]
+
+Provider: Microsoft
+Currency: USD
+Period: 2024-09-01 00:00:00 -> 2024-10-01 00:00:00
+Tag status: missing
+Records: 3,860
+  BilledCost: 41,886.53 [COMPLETE]
+  EffectiveCost: 41,941.23 [COMPLETE]
+  ListCost: 41,845.25 [COMPLETE]
+  ContractedCost: 41,843.22 [COMPLETE]
+
+Provider: Microsoft
+Currency: USD
+Period: 2024-09-01 00:00:00 -> 2024-10-01 00:00:00
+Tag status: text_present
+Records: 266,632
+  BilledCost: 28,959.56 [COMPLETE]
+  EffectiveCost: 30,064.93 [COMPLETE]
+  ListCost: 28,963.04 [COMPLETE]
+  ContractedCost: 28,947.96 [COMPLETE]
+
+Provider: Oracle
+Currency: UNKNOWN_CURRENCY
+Period: 2024-09-01 00:00:00 -> 2024-10-01 00:00:00
+Tag status: text_present
+Records: 209
+  BilledCost: 0.00 [COMPLETE]
+  EffectiveCost: 0.00 [COMPLETE]
+  ListCost: 0.00 [COMPLETE]
+  ContractedCost: N/A [INCOMPLETE]
+    Missing: 209 | Invalid: 0
+
+Provider: Oracle
+Currency: UNKNOWN_CURRENCY
+Period: 2024-10-01 00:00:00 -> 2024-11-01 00:00:00
+Tag status: text_present
+Records: 18
+  BilledCost: 0.00 [COMPLETE]
+  EffectiveCost: 0.00 [COMPLETE]
+  ListCost: 0.00 [COMPLETE]
+  ContractedCost: N/A [INCOMPLETE]
+    Missing: 18 | Invalid: 0
+
+Provider: Oracle
+Currency: USD
+Period: 2024-09-01 00:00:00 -> 2024-10-01 00:00:00
+Tag status: text_present
+Records: 34,166
+  BilledCost: 1,030.77 [COMPLETE]
+  EffectiveCost: 850.00 [COMPLETE]
+  ListCost: 384.60 [INCOMPLETE]
+    Missing: 238 | Invalid: 0
+  ContractedCost: N/A [INCOMPLETE]
+    Missing: 34,166 | Invalid: 0
+
+Provider: Oracle
+Currency: USD
+Period: 2024-10-01 00:00:00 -> 2024-11-01 00:00:00
+Tag status: text_present
+Records: 2,023
+  BilledCost: 96.82 [COMPLETE]
+  EffectiveCost: 75.00 [COMPLETE]
+  ListCost: 43.09 [INCOMPLETE]
+    Missing: 21 | Invalid: 0
+  ContractedCost: N/A [INCOMPLETE]
+    Missing: 2,023 | Invalid: 0
+
+Elapsed: 88.66s
+
+JSON evidence saved: docs/evidence/financial_reconciliation.json

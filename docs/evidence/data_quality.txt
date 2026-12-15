@@ -1,0 +1,332 @@
+Iniciando Data Quality Assessment...
+Processados: 1,000,000 registros
+Processados: 2,000,000 registros
+Processados: 3,000,000 registros
+Processados: 4,000,000 registros
+Processados: 5,000,000 registros
+
+=== FOCUS - DATA QUALITY ASSESSMENT ===
+Dataset: focus_data_table.csv.gz
+Total: 5,488,359
+Malformed: 0
+
+============================================================
+PROVIDER: 'AWS'
+Records: 5,181,336
+
+--- CURRENCIES ---
+  'USD': 5,181,336
+
+--- CHARGE_CATEGORIES ---
+  'Usage': 5,163,211
+  'Credit': 17,334
+  'Tax': 515
+  'Purchase': 276
+
+--- NUMERIC_QUALITY ---
+
+BilledCost:
+  positive: 3,424,507
+  zero: 1,739,495
+  negative: 17,334
+
+EffectiveCost:
+  zero: 5,130,495
+  negative: 5,533
+  positive: 45,308
+
+ListCost:
+  positive: 3,434,484
+  zero: 1,729,561
+  negative: 17,291
+
+ContractedCost:
+  zero: 5,130,212
+  negative: 5,533
+  positive: 45,591
+
+ContractedUnitPrice:
+  zero: 5,055,364
+  positive: 119,924
+  negative: 5,533
+  textual_null: 515
+
+ListUnitPrice:
+  positive: 3,511,516
+  zero: 1,649,824
+  textual_null: 7,475
+  negative: 12,521
+
+ConsumedQuantity:
+  positive: 5,084,899
+  textual_null: 18,125
+  zero: 78,312
+
+PricingQuantity:
+  positive: 5,085,175
+  zero: 95,646
+  textual_null: 515
+
+--- GOVERNANCE ---
+
+BillingCurrency:
+  present: 5,181,336
+
+BillingAccountId:
+  present: 5,181,336
+
+SubAccountId:
+  present: 5,181,326
+  textual_null: 10
+
+ResourceId:
+  present: 4,713,897
+  textual_null: 467,439
+
+Tags:
+  textual_null: 1,732,141
+  present: 3,449,195
+
+--- TEMPORAL_QUALITY ---
+
+BillingPeriod:
+  valid_interval: 5,181,336
+
+ChargePeriod:
+  valid_interval: 5,181,336
+
+--- BILLING_PERIODS ---
+  '2024-09-01 00:00:00 -> 2024-10-01 00:00:00': 5,181,336
+
+============================================================
+PROVIDER: 'Oracle'
+Records: 36,416
+
+--- CURRENCIES ---
+  'USD': 36,189
+  '': 227
+
+--- CHARGE_CATEGORIES ---
+  'Usage': 23,676
+  'Adjustment': 12,740
+
+--- NUMERIC_QUALITY ---
+
+BilledCost:
+  zero: 8,631
+  positive: 21,415
+  negative: 6,370
+
+EffectiveCost:
+  zero: 33,995
+  negative: 970
+  positive: 1,451
+
+ListCost:
+  zero: 23,647
+  positive: 12,510
+  textual_null: 259
+
+ContractedCost:
+  textual_null: 36,416
+
+ContractedUnitPrice:
+  textual_null: 36,416
+
+ListUnitPrice:
+  zero: 22,897
+  positive: 13,260
+  empty: 259
+
+ConsumedQuantity:
+  positive: 25,357
+  zero: 4,689
+  negative: 6,370
+
+PricingQuantity:
+  positive: 25,357
+  zero: 4,689
+  negative: 6,370
+
+--- GOVERNANCE ---
+
+BillingCurrency:
+  present: 36,189
+  empty: 227
+
+BillingAccountId:
+  present: 36,416
+
+SubAccountId:
+  present: 36,416
+
+ResourceId:
+  present: 36,416
+
+Tags:
+  present: 36,416
+
+--- TEMPORAL_QUALITY ---
+
+BillingPeriod:
+  valid_interval: 36,416
+
+ChargePeriod:
+  valid_interval: 36,416
+
+--- BILLING_PERIODS ---
+  '2024-09-01 00:00:00 -> 2024-10-01 00:00:00': 34,375
+  '2024-10-01 00:00:00 -> 2024-11-01 00:00:00': 2,041
+
+============================================================
+PROVIDER: 'Google Cloud'
+Records: 115
+
+--- CURRENCIES ---
+  'USD': 115
+
+--- CHARGE_CATEGORIES ---
+  'usage': 115
+
+--- NUMERIC_QUALITY ---
+
+BilledCost:
+  positive: 113
+  zero: 2
+
+EffectiveCost:
+  zero: 115
+
+ListCost:
+  positive: 113
+  zero: 2
+
+ContractedCost:
+  zero: 115
+
+ContractedUnitPrice:
+  zero: 115
+
+ListUnitPrice:
+  positive: 115
+
+ConsumedQuantity:
+  positive: 115
+
+PricingQuantity:
+  positive: 115
+
+--- GOVERNANCE ---
+
+BillingCurrency:
+  present: 115
+
+BillingAccountId:
+  present: 115
+
+SubAccountId:
+  present: 115
+
+ResourceId:
+  empty: 115
+
+Tags:
+  present: 26
+  textual_null: 89
+
+--- TEMPORAL_QUALITY ---
+
+BillingPeriod:
+  valid_interval: 115
+
+ChargePeriod:
+  valid_interval: 115
+
+--- BILLING_PERIODS ---
+  '2024-03-01 08:00:00 -> 2024-03-31 07:00:00': 115
+
+============================================================
+PROVIDER: 'Microsoft'
+Records: 270,492
+
+--- CURRENCIES ---
+  'USD': 270,492
+
+--- CHARGE_CATEGORIES ---
+  'Usage': 270,490
+  'Purchase': 2
+
+--- NUMERIC_QUALITY ---
+
+BilledCost:
+  positive: 181,659
+  negative: 80,286
+  zero: 8,547
+
+EffectiveCost:
+  positive: 182,910
+  negative: 80,286
+  zero: 7,296
+
+ListCost:
+  positive: 181,789
+  negative: 80,286
+  zero: 8,417
+
+ContractedCost:
+  positive: 181,663
+  negative: 80,224
+  zero: 8,605
+
+ContractedUnitPrice:
+  positive: 262,075
+  zero: 8,417
+
+ListUnitPrice:
+  positive: 262,075
+  zero: 8,417
+
+ConsumedQuantity:
+  positive: 188,110
+  negative: 82,344
+  zero: 36
+  textual_null: 2
+
+PricingQuantity:
+  positive: 188,000
+  negative: 82,288
+  zero: 204
+
+--- GOVERNANCE ---
+
+BillingCurrency:
+  present: 270,492
+
+BillingAccountId:
+  present: 270,492
+
+SubAccountId:
+  present: 270,454
+  textual_null: 38
+
+ResourceId:
+  present: 270,492
+
+Tags:
+  present: 266,632
+  textual_null: 3,860
+
+--- TEMPORAL_QUALITY ---
+
+BillingPeriod:
+  valid_interval: 270,492
+
+ChargePeriod:
+  valid_interval: 270,492
+
+--- BILLING_PERIODS ---
+  '2024-09-01 00:00:00 -> 2024-10-01 00:00:00': 270,492
+
+Elapsed: 86.45s
+
+JSON evidence saved: docs/evidence/data_quality.json

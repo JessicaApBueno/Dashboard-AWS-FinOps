@@ -1,0 +1,326 @@
+{
+  "dataset": "focus_data_table.csv.gz",
+  "total_records": 5488359,
+  "valid_structure_records": 5488359,
+  "malformed_records": 0,
+  "providers": {
+    "AWS": 5181336,
+    "Oracle": 36416,
+    "Google Cloud": 115,
+    "Microsoft": 270492
+  },
+  "currencies": {
+    "AWS": {
+      "USD": 5181336
+    },
+    "Oracle": {
+      "USD": 36189,
+      "": 227
+    },
+    "Google Cloud": {
+      "USD": 115
+    },
+    "Microsoft": {
+      "USD": 270492
+    }
+  },
+  "charge_categories": {
+    "AWS": {
+      "Usage": 5163211,
+      "Credit": 17334,
+      "Tax": 515,
+      "Purchase": 276
+    },
+    "Oracle": {
+      "Usage": 23676,
+      "Adjustment": 12740
+    },
+    "Google Cloud": {
+      "usage": 115
+    },
+    "Microsoft": {
+      "Usage": 270490,
+      "Purchase": 2
+    }
+  },
+  "numeric_quality": {
+    "AWS": {
+      "BilledCost": {
+        "positive": 3424507,
+        "zero": 1739495,
+        "negative": 17334
+      },
+      "EffectiveCost": {
+        "zero": 5130495,
+        "negative": 5533,
+        "positive": 45308
+      },
+      "ListCost": {
+        "positive": 3434484,
+        "zero": 1729561,
+        "negative": 17291
+      },
+      "ContractedCost": {
+        "zero": 5130212,
+        "negative": 5533,
+        "positive": 45591
+      },
+      "ContractedUnitPrice": {
+        "zero": 5055364,
+        "positive": 119924,
+        "negative": 5533,
+        "textual_null": 515
+      },
+      "ListUnitPrice": {
+        "positive": 3511516,
+        "zero": 1649824,
+        "textual_null": 7475,
+        "negative": 12521
+      },
+      "ConsumedQuantity": {
+        "positive": 5084899,
+        "textual_null": 18125,
+        "zero": 78312
+      },
+      "PricingQuantity": {
+        "positive": 5085175,
+        "zero": 95646,
+        "textual_null": 515
+      }
+    },
+    "Oracle": {
+      "BilledCost": {
+        "zero": 8631,
+        "positive": 21415,
+        "negative": 6370
+      },
+      "EffectiveCost": {
+        "zero": 33995,
+        "negative": 970,
+        "positive": 1451
+      },
+      "ListCost": {
+        "zero": 23647,
+        "positive": 12510,
+        "textual_null": 259
+      },
+      "ContractedCost": {
+        "textual_null": 36416
+      },
+      "ContractedUnitPrice": {
+        "textual_null": 36416
+      },
+      "ListUnitPrice": {
+        "zero": 22897,
+        "positive": 13260,
+        "empty": 259
+      },
+      "ConsumedQuantity": {
+        "positive": 25357,
+        "zero": 4689,
+        "negative": 6370
+      },
+      "PricingQuantity": {
+        "positive": 25357,
+        "zero": 4689,
+        "negative": 6370
+      }
+    },
+    "Google Cloud": {
+      "BilledCost": {
+        "positive": 113,
+        "zero": 2
+      },
+      "EffectiveCost": {
+        "zero": 115
+      },
+      "ListCost": {
+        "positive": 113,
+        "zero": 2
+      },
+      "ContractedCost": {
+        "zero": 115
+      },
+      "ContractedUnitPrice": {
+        "zero": 115
+      },
+      "ListUnitPrice": {
+        "positive": 115
+      },
+      "ConsumedQuantity": {
+        "positive": 115
+      },
+      "PricingQuantity": {
+        "positive": 115
+      }
+    },
+    "Microsoft": {
+      "BilledCost": {
+        "positive": 181659,
+        "negative": 80286,
+        "zero": 8547
+      },
+      "EffectiveCost": {
+        "positive": 182910,
+        "negative": 80286,
+        "zero": 7296
+      },
+      "ListCost": {
+        "positive": 181789,
+        "negative": 80286,
+        "zero": 8417
+      },
+      "ContractedCost": {
+        "positive": 181663,
+        "negative": 80224,
+        "zero": 8605
+      },
+      "ContractedUnitPrice": {
+        "positive": 262075,
+        "zero": 8417
+      },
+      "ListUnitPrice": {
+        "positive": 262075,
+        "zero": 8417
+      },
+      "ConsumedQuantity": {
+        "positive": 188110,
+        "negative": 82344,
+        "zero": 36,
+        "textual_null": 2
+      },
+      "PricingQuantity": {
+        "positive": 188000,
+        "negative": 82288,
+        "zero": 204
+      }
+    }
+  },
+  "governance": {
+    "AWS": {
+      "BillingCurrency": {
+        "present": 5181336
+      },
+      "BillingAccountId": {
+        "present": 5181336
+      },
+      "SubAccountId": {
+        "present": 5181326,
+        "textual_null": 10
+      },
+      "ResourceId": {
+        "present": 4713897,
+        "textual_null": 467439
+      },
+      "Tags": {
+        "textual_null": 1732141,
+        "present": 3449195
+      }
+    },
+    "Oracle": {
+      "BillingCurrency": {
+        "present": 36189,
+        "empty": 227
+      },
+      "BillingAccountId": {
+        "present": 36416
+      },
+      "SubAccountId": {
+        "present": 36416
+      },
+      "ResourceId": {
+        "present": 36416
+      },
+      "Tags": {
+        "present": 36416
+      }
+    },
+    "Google Cloud": {
+      "BillingCurrency": {
+        "present": 115
+      },
+      "BillingAccountId": {
+        "present": 115
+      },
+      "SubAccountId": {
+        "present": 115
+      },
+      "ResourceId": {
+        "empty": 115
+      },
+      "Tags": {
+        "present": 26,
+        "textual_null": 89
+      }
+    },
+    "Microsoft": {
+      "BillingCurrency": {
+        "present": 270492
+      },
+      "BillingAccountId": {
+        "present": 270492
+      },
+      "SubAccountId": {
+        "present": 270454,
+        "textual_null": 38
+      },
+      "ResourceId": {
+        "present": 270492
+      },
+      "Tags": {
+        "present": 266632,
+        "textual_null": 3860
+      }
+    }
+  },
+  "temporal_quality": {
+    "AWS": {
+      "BillingPeriod": {
+        "valid_interval": 5181336
+      },
+      "ChargePeriod": {
+        "valid_interval": 5181336
+      }
+    },
+    "Oracle": {
+      "BillingPeriod": {
+        "valid_interval": 36416
+      },
+      "ChargePeriod": {
+        "valid_interval": 36416
+      }
+    },
+    "Google Cloud": {
+      "BillingPeriod": {
+        "valid_interval": 115
+      },
+      "ChargePeriod": {
+        "valid_interval": 115
+      }
+    },
+    "Microsoft": {
+      "BillingPeriod": {
+        "valid_interval": 270492
+      },
+      "ChargePeriod": {
+        "valid_interval": 270492
+      }
+    }
+  },
+  "billing_periods": {
+    "AWS": {
+      "2024-09-01 00:00:00 -> 2024-10-01 00:00:00": 5181336
+    },
+    "Oracle": {
+      "2024-09-01 00:00:00 -> 2024-10-01 00:00:00": 34375,
+      "2024-10-01 00:00:00 -> 2024-11-01 00:00:00": 2041
+    },
+    "Google Cloud": {
+      "2024-03-01 08:00:00 -> 2024-03-31 07:00:00": 115
+    },
+    "Microsoft": {
+      "2024-09-01 00:00:00 -> 2024-10-01 00:00:00": 270492
+    }
+  },
+  "elapsed_seconds": 86.45
+}

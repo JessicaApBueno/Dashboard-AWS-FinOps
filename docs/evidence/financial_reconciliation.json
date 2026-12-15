@@ -1,0 +1,1571 @@
+{
+  "dataset": "focus_data_table.csv.gz",
+  "total_records": 5488359,
+  "malformed_records": 0,
+  "by_period": [
+    {
+      "provider": "AWS",
+      "currency": "USD",
+      "billing_period_start": "2024-09-01 00:00:00",
+      "billing_period_end": "2024-10-01 00:00:00",
+      "records": 5181336,
+      "costs": {
+        "BilledCost": {
+          "sum_valid": "31144.92742278950",
+          "valid": 5181336,
+          "missing": 0,
+          "invalid": 0,
+          "complete": true
+        },
+        "EffectiveCost": {
+          "sum_valid": "1992.28000000000",
+          "valid": 5181336,
+          "missing": 0,
+          "invalid": 0,
+          "complete": true
+        },
+        "ListCost": {
+          "sum_valid": "33777.03468545900",
+          "valid": 5181336,
+          "missing": 0,
+          "invalid": 0,
+          "complete": true
+        },
+        "ContractedCost": {
+          "sum_valid": "2557.28000000000",
+          "valid": 5181336,
+          "missing": 0,
+          "invalid": 0,
+          "complete": true
+        }
+      },
+      "differences": {
+        "ListCost_minus_EffectiveCost": {
+          "sum_valid": "31784.75468545900",
+          "valid": 5181336,
+          "missing": 0,
+          "invalid": 0,
+          "complete": true
+        },
+        "BilledCost_minus_EffectiveCost": {
+          "sum_valid": "29152.64742278950",
+          "valid": 5181336,
+          "missing": 0,
+          "invalid": 0,
+          "complete": true
+        }
+      }
+    },
+    {
+      "provider": "Google Cloud",
+      "currency": "USD",
+      "billing_period_start": "2024-03-01 08:00:00",
+      "billing_period_end": "2024-03-31 07:00:00",
+      "records": 115,
+      "costs": {
+        "BilledCost": {
+          "sum_valid": "3.10852600000",
+          "valid": 115,
+          "missing": 0,
+          "invalid": 0,
+          "complete": true
+        },
+        "EffectiveCost": {
+          "sum_valid": "0E-11",
+          "valid": 115,
+          "missing": 0,
+          "invalid": 0,
+          "complete": true
+        },
+        "ListCost": {
+          "sum_valid": "3.10852600000",
+          "valid": 115,
+          "missing": 0,
+          "invalid": 0,
+          "complete": true
+        },
+        "ContractedCost": {
+          "sum_valid": "0E-11",
+          "valid": 115,
+          "missing": 0,
+          "invalid": 0,
+          "complete": true
+        }
+      },
+      "differences": {
+        "ListCost_minus_EffectiveCost": {
+          "sum_valid": "3.10852600000",
+          "valid": 115,
+          "missing": 0,
+          "invalid": 0,
+          "complete": true
+        },
+        "BilledCost_minus_EffectiveCost": {
+          "sum_valid": "3.10852600000",
+          "valid": 115,
+          "missing": 0,
+          "invalid": 0,
+          "complete": true
+        }
+      }
+    },
+    {
+      "provider": "Microsoft",
+      "currency": "USD",
+      "billing_period_start": "2024-09-01 00:00:00",
+      "billing_period_end": "2024-10-01 00:00:00",
+      "records": 270492,
+      "costs": {
+        "BilledCost": {
+          "sum_valid": "70846.08820320556",
+          "valid": 270492,
+          "missing": 0,
+          "invalid": 0,
+          "complete": true
+        },
+        "EffectiveCost": {
+          "sum_valid": "72006.15740661209",
+          "valid": 270492,
+          "missing": 0,
+          "invalid": 0,
+          "complete": true
+        },
+        "ListCost": {
+          "sum_valid": "70808.28919914158",
+          "valid": 270492,
+          "missing": 0,
+          "invalid": 0,
+          "complete": true
+        },
+        "ContractedCost": {
+          "sum_valid": "70791.18173154618",
+          "valid": 270492,
+          "missing": 0,
+          "invalid": 0,
+          "complete": true
+        }
+      },
+      "differences": {
+        "ListCost_minus_EffectiveCost": {
+          "sum_valid": "-1197.86820747051",
+          "valid": 270492,
+          "missing": 0,
+          "invalid": 0,
+          "complete": true
+        },
+        "BilledCost_minus_EffectiveCost": {
+          "sum_valid": "-1160.06920340653",
+          "valid": 270492,
+          "missing": 0,
+          "invalid": 0,
+          "complete": true
+        }
+      }
+    },
+    {
+      "provider": "Oracle",
+      "currency": "UNKNOWN_CURRENCY",
+      "billing_period_start": "2024-09-01 00:00:00",
+      "billing_period_end": "2024-10-01 00:00:00",
+      "records": 209,
+      "costs": {
+        "BilledCost": {
+          "sum_valid": "0E-11",
+          "valid": 209,
+          "missing": 0,
+          "invalid": 0,
+          "complete": true
+        },
+        "EffectiveCost": {
+          "sum_valid": "0E-11",
+          "valid": 209,
+          "missing": 0,
+          "invalid": 0,
+          "complete": true
+        },
+        "ListCost": {
+          "sum_valid": "0E-11",
+          "valid": 209,
+          "missing": 0,
+          "invalid": 0,
+          "complete": true
+        },
+        "ContractedCost": {
+          "sum_valid": null,
+          "valid": 0,
+          "missing": 209,
+          "invalid": 0,
+          "complete": false
+        }
+      },
+      "differences": {
+        "ListCost_minus_EffectiveCost": {
+          "sum_valid": "0E-11",
+          "valid": 209,
+          "missing": 0,
+          "invalid": 0,
+          "complete": true
+        },
+        "BilledCost_minus_EffectiveCost": {
+          "sum_valid": "0E-11",
+          "valid": 209,
+          "missing": 0,
+          "invalid": 0,
+          "complete": true
+        }
+      }
+    },
+    {
+      "provider": "Oracle",
+      "currency": "UNKNOWN_CURRENCY",
+      "billing_period_start": "2024-10-01 00:00:00",
+      "billing_period_end": "2024-11-01 00:00:00",
+      "records": 18,
+      "costs": {
+        "BilledCost": {
+          "sum_valid": "0E-11",
+          "valid": 18,
+          "missing": 0,
+          "invalid": 0,
+          "complete": true
+        },
+        "EffectiveCost": {
+          "sum_valid": "0E-11",
+          "valid": 18,
+          "missing": 0,
+          "invalid": 0,
+          "complete": true
+        },
+        "ListCost": {
+          "sum_valid": "0E-11",
+          "valid": 18,
+          "missing": 0,
+          "invalid": 0,
+          "complete": true
+        },
+        "ContractedCost": {
+          "sum_valid": null,
+          "valid": 0,
+          "missing": 18,
+          "invalid": 0,
+          "complete": false
+        }
+      },
+      "differences": {
+        "ListCost_minus_EffectiveCost": {
+          "sum_valid": "0E-11",
+          "valid": 18,
+          "missing": 0,
+          "invalid": 0,
+          "complete": true
+        },
+        "BilledCost_minus_EffectiveCost": {
+          "sum_valid": "0E-11",
+          "valid": 18,
+          "missing": 0,
+          "invalid": 0,
+          "complete": true
+        }
+      }
+    },
+    {
+      "provider": "Oracle",
+      "currency": "USD",
+      "billing_period_start": "2024-09-01 00:00:00",
+      "billing_period_end": "2024-10-01 00:00:00",
+      "records": 34166,
+      "costs": {
+        "BilledCost": {
+          "sum_valid": "1030.77422247492",
+          "valid": 34166,
+          "missing": 0,
+          "invalid": 0,
+          "complete": true
+        },
+        "EffectiveCost": {
+          "sum_valid": "850.00000000000",
+          "valid": 34166,
+          "missing": 0,
+          "invalid": 0,
+          "complete": true
+        },
+        "ListCost": {
+          "sum_valid": "384.60141691668",
+          "valid": 33928,
+          "missing": 238,
+          "invalid": 0,
+          "complete": false
+        },
+        "ContractedCost": {
+          "sum_valid": null,
+          "valid": 0,
+          "missing": 34166,
+          "invalid": 0,
+          "complete": false
+        }
+      },
+      "differences": {
+        "ListCost_minus_EffectiveCost": {
+          "sum_valid": "-465.39858308332",
+          "valid": 33928,
+          "missing": 238,
+          "invalid": 0,
+          "complete": false
+        },
+        "BilledCost_minus_EffectiveCost": {
+          "sum_valid": "180.77422247492",
+          "valid": 34166,
+          "missing": 0,
+          "invalid": 0,
+          "complete": true
+        }
+      }
+    },
+    {
+      "provider": "Oracle",
+      "currency": "USD",
+      "billing_period_start": "2024-10-01 00:00:00",
+      "billing_period_end": "2024-11-01 00:00:00",
+      "records": 2023,
+      "costs": {
+        "BilledCost": {
+          "sum_valid": "96.81567243746",
+          "valid": 2023,
+          "missing": 0,
+          "invalid": 0,
+          "complete": true
+        },
+        "EffectiveCost": {
+          "sum_valid": "75.00000000000",
+          "valid": 2023,
+          "missing": 0,
+          "invalid": 0,
+          "complete": true
+        },
+        "ListCost": {
+          "sum_valid": "43.08837243738",
+          "valid": 2002,
+          "missing": 21,
+          "invalid": 0,
+          "complete": false
+        },
+        "ContractedCost": {
+          "sum_valid": null,
+          "valid": 0,
+          "missing": 2023,
+          "invalid": 0,
+          "complete": false
+        }
+      },
+      "differences": {
+        "ListCost_minus_EffectiveCost": {
+          "sum_valid": "-31.91162756262",
+          "valid": 2002,
+          "missing": 21,
+          "invalid": 0,
+          "complete": false
+        },
+        "BilledCost_minus_EffectiveCost": {
+          "sum_valid": "21.81567243746",
+          "valid": 2023,
+          "missing": 0,
+          "invalid": 0,
+          "complete": true
+        }
+      }
+    }
+  ],
+  "by_category": [
+    {
+      "provider": "AWS",
+      "currency": "USD",
+      "billing_period_start": "2024-09-01 00:00:00",
+      "billing_period_end": "2024-10-01 00:00:00",
+      "category": "Credit",
+      "records": 17334,
+      "costs": {
+        "BilledCost": {
+          "sum_valid": "-79444.08525323750",
+          "valid": 17334,
+          "missing": 0,
+          "invalid": 0,
+          "complete": true
+        },
+        "EffectiveCost": {
+          "sum_valid": "-78898.00000000000",
+          "valid": 17334,
+          "missing": 0,
+          "invalid": 0,
+          "complete": true
+        },
+        "ListCost": {
+          "sum_valid": "-79410.23599912160",
+          "valid": 17334,
+          "missing": 0,
+          "invalid": 0,
+          "complete": true
+        },
+        "ContractedCost": {
+          "sum_valid": "-78898.00000000000",
+          "valid": 17334,
+          "missing": 0,
+          "invalid": 0,
+          "complete": true
+        }
+      },
+      "differences": {
+        "ListCost_minus_EffectiveCost": {
+          "sum_valid": "-512.23599912160",
+          "valid": 17334,
+          "missing": 0,
+          "invalid": 0,
+          "complete": true
+        },
+        "BilledCost_minus_EffectiveCost": {
+          "sum_valid": "-546.08525323750",
+          "valid": 17334,
+          "missing": 0,
+          "invalid": 0,
+          "complete": true
+        }
+      }
+    },
+    {
+      "provider": "AWS",
+      "currency": "USD",
+      "billing_period_start": "2024-09-01 00:00:00",
+      "billing_period_end": "2024-10-01 00:00:00",
+      "category": "Purchase",
+      "records": 276,
+      "costs": {
+        "BilledCost": {
+          "sum_valid": "156.46500000000",
+          "valid": 276,
+          "missing": 0,
+          "invalid": 0,
+          "complete": true
+        },
+        "EffectiveCost": {
+          "sum_valid": "0E-11",
+          "valid": 276,
+          "missing": 0,
+          "invalid": 0,
+          "complete": true
+        },
+        "ListCost": {
+          "sum_valid": "156.46500000000",
+          "valid": 276,
+          "missing": 0,
+          "invalid": 0,
+          "complete": true
+        },
+        "ContractedCost": {
+          "sum_valid": "135.00000000000",
+          "valid": 276,
+          "missing": 0,
+          "invalid": 0,
+          "complete": true
+        }
+      },
+      "differences": {
+        "ListCost_minus_EffectiveCost": {
+          "sum_valid": "156.46500000000",
+          "valid": 276,
+          "missing": 0,
+          "invalid": 0,
+          "complete": true
+        },
+        "BilledCost_minus_EffectiveCost": {
+          "sum_valid": "156.46500000000",
+          "valid": 276,
+          "missing": 0,
+          "invalid": 0,
+          "complete": true
+        }
+      }
+    },
+    {
+      "provider": "AWS",
+      "currency": "USD",
+      "billing_period_start": "2024-09-01 00:00:00",
+      "billing_period_end": "2024-10-01 00:00:00",
+      "category": "Tax",
+      "records": 515,
+      "costs": {
+        "BilledCost": {
+          "sum_valid": "179.13000000000",
+          "valid": 515,
+          "missing": 0,
+          "invalid": 0,
+          "complete": true
+        },
+        "EffectiveCost": {
+          "sum_valid": "180.00000000000",
+          "valid": 515,
+          "missing": 0,
+          "invalid": 0,
+          "complete": true
+        },
+        "ListCost": {
+          "sum_valid": "179.13000000000",
+          "valid": 515,
+          "missing": 0,
+          "invalid": 0,
+          "complete": true
+        },
+        "ContractedCost": {
+          "sum_valid": "180.00000000000",
+          "valid": 515,
+          "missing": 0,
+          "invalid": 0,
+          "complete": true
+        }
+      },
+      "differences": {
+        "ListCost_minus_EffectiveCost": {
+          "sum_valid": "-0.87000000000",
+          "valid": 515,
+          "missing": 0,
+          "invalid": 0,
+          "complete": true
+        },
+        "BilledCost_minus_EffectiveCost": {
+          "sum_valid": "-0.87000000000",
+          "valid": 515,
+          "missing": 0,
+          "invalid": 0,
+          "complete": true
+        }
+      }
+    },
+    {
+      "provider": "AWS",
+      "currency": "USD",
+      "billing_period_start": "2024-09-01 00:00:00",
+      "billing_period_end": "2024-10-01 00:00:00",
+      "category": "Usage",
+      "records": 5163211,
+      "costs": {
+        "BilledCost": {
+          "sum_valid": "110253.41767602700",
+          "valid": 5163211,
+          "missing": 0,
+          "invalid": 0,
+          "complete": true
+        },
+        "EffectiveCost": {
+          "sum_valid": "80710.28000000000",
+          "valid": 5163211,
+          "missing": 0,
+          "invalid": 0,
+          "complete": true
+        },
+        "ListCost": {
+          "sum_valid": "112851.67568458060",
+          "valid": 5163211,
+          "missing": 0,
+          "invalid": 0,
+          "complete": true
+        },
+        "ContractedCost": {
+          "sum_valid": "81140.28000000000",
+          "valid": 5163211,
+          "missing": 0,
+          "invalid": 0,
+          "complete": true
+        }
+      },
+      "differences": {
+        "ListCost_minus_EffectiveCost": {
+          "sum_valid": "32141.39568458060",
+          "valid": 5163211,
+          "missing": 0,
+          "invalid": 0,
+          "complete": true
+        },
+        "BilledCost_minus_EffectiveCost": {
+          "sum_valid": "29543.13767602700",
+          "valid": 5163211,
+          "missing": 0,
+          "invalid": 0,
+          "complete": true
+        }
+      }
+    },
+    {
+      "provider": "Google Cloud",
+      "currency": "USD",
+      "billing_period_start": "2024-03-01 08:00:00",
+      "billing_period_end": "2024-03-31 07:00:00",
+      "category": "Usage",
+      "records": 115,
+      "costs": {
+        "BilledCost": {
+          "sum_valid": "3.10852600000",
+          "valid": 115,
+          "missing": 0,
+          "invalid": 0,
+          "complete": true
+        },
+        "EffectiveCost": {
+          "sum_valid": "0E-11",
+          "valid": 115,
+          "missing": 0,
+          "invalid": 0,
+          "complete": true
+        },
+        "ListCost": {
+          "sum_valid": "3.10852600000",
+          "valid": 115,
+          "missing": 0,
+          "invalid": 0,
+          "complete": true
+        },
+        "ContractedCost": {
+          "sum_valid": "0E-11",
+          "valid": 115,
+          "missing": 0,
+          "invalid": 0,
+          "complete": true
+        }
+      },
+      "differences": {
+        "ListCost_minus_EffectiveCost": {
+          "sum_valid": "3.10852600000",
+          "valid": 115,
+          "missing": 0,
+          "invalid": 0,
+          "complete": true
+        },
+        "BilledCost_minus_EffectiveCost": {
+          "sum_valid": "3.10852600000",
+          "valid": 115,
+          "missing": 0,
+          "invalid": 0,
+          "complete": true
+        }
+      }
+    },
+    {
+      "provider": "Microsoft",
+      "currency": "USD",
+      "billing_period_start": "2024-09-01 00:00:00",
+      "billing_period_end": "2024-10-01 00:00:00",
+      "category": "Purchase",
+      "records": 2,
+      "costs": {
+        "BilledCost": {
+          "sum_valid": "41.28000000000",
+          "valid": 2,
+          "missing": 0,
+          "invalid": 0,
+          "complete": true
+        },
+        "EffectiveCost": {
+          "sum_valid": "0E-11",
+          "valid": 2,
+          "missing": 0,
+          "invalid": 0,
+          "complete": true
+        },
+        "ListCost": {
+          "sum_valid": "0E-11",
+          "valid": 2,
+          "missing": 0,
+          "invalid": 0,
+          "complete": true
+        },
+        "ContractedCost": {
+          "sum_valid": "0E-11",
+          "valid": 2,
+          "missing": 0,
+          "invalid": 0,
+          "complete": true
+        }
+      },
+      "differences": {
+        "ListCost_minus_EffectiveCost": {
+          "sum_valid": "0E-11",
+          "valid": 2,
+          "missing": 0,
+          "invalid": 0,
+          "complete": true
+        },
+        "BilledCost_minus_EffectiveCost": {
+          "sum_valid": "41.28000000000",
+          "valid": 2,
+          "missing": 0,
+          "invalid": 0,
+          "complete": true
+        }
+      }
+    },
+    {
+      "provider": "Microsoft",
+      "currency": "USD",
+      "billing_period_start": "2024-09-01 00:00:00",
+      "billing_period_end": "2024-10-01 00:00:00",
+      "category": "Usage",
+      "records": 270490,
+      "costs": {
+        "BilledCost": {
+          "sum_valid": "70804.80820320556",
+          "valid": 270490,
+          "missing": 0,
+          "invalid": 0,
+          "complete": true
+        },
+        "EffectiveCost": {
+          "sum_valid": "72006.15740661209",
+          "valid": 270490,
+          "missing": 0,
+          "invalid": 0,
+          "complete": true
+        },
+        "ListCost": {
+          "sum_valid": "70808.28919914158",
+          "valid": 270490,
+          "missing": 0,
+          "invalid": 0,
+          "complete": true
+        },
+        "ContractedCost": {
+          "sum_valid": "70791.18173154618",
+          "valid": 270490,
+          "missing": 0,
+          "invalid": 0,
+          "complete": true
+        }
+      },
+      "differences": {
+        "ListCost_minus_EffectiveCost": {
+          "sum_valid": "-1197.86820747051",
+          "valid": 270490,
+          "missing": 0,
+          "invalid": 0,
+          "complete": true
+        },
+        "BilledCost_minus_EffectiveCost": {
+          "sum_valid": "-1201.34920340653",
+          "valid": 270490,
+          "missing": 0,
+          "invalid": 0,
+          "complete": true
+        }
+      }
+    },
+    {
+      "provider": "Oracle",
+      "currency": "UNKNOWN_CURRENCY",
+      "billing_period_start": "2024-09-01 00:00:00",
+      "billing_period_end": "2024-10-01 00:00:00",
+      "category": "Usage",
+      "records": 209,
+      "costs": {
+        "BilledCost": {
+          "sum_valid": "0E-11",
+          "valid": 209,
+          "missing": 0,
+          "invalid": 0,
+          "complete": true
+        },
+        "EffectiveCost": {
+          "sum_valid": "0E-11",
+          "valid": 209,
+          "missing": 0,
+          "invalid": 0,
+          "complete": true
+        },
+        "ListCost": {
+          "sum_valid": "0E-11",
+          "valid": 209,
+          "missing": 0,
+          "invalid": 0,
+          "complete": true
+        },
+        "ContractedCost": {
+          "sum_valid": null,
+          "valid": 0,
+          "missing": 209,
+          "invalid": 0,
+          "complete": false
+        }
+      },
+      "differences": {
+        "ListCost_minus_EffectiveCost": {
+          "sum_valid": "0E-11",
+          "valid": 209,
+          "missing": 0,
+          "invalid": 0,
+          "complete": true
+        },
+        "BilledCost_minus_EffectiveCost": {
+          "sum_valid": "0E-11",
+          "valid": 209,
+          "missing": 0,
+          "invalid": 0,
+          "complete": true
+        }
+      }
+    },
+    {
+      "provider": "Oracle",
+      "currency": "UNKNOWN_CURRENCY",
+      "billing_period_start": "2024-10-01 00:00:00",
+      "billing_period_end": "2024-11-01 00:00:00",
+      "category": "Usage",
+      "records": 18,
+      "costs": {
+        "BilledCost": {
+          "sum_valid": "0E-11",
+          "valid": 18,
+          "missing": 0,
+          "invalid": 0,
+          "complete": true
+        },
+        "EffectiveCost": {
+          "sum_valid": "0E-11",
+          "valid": 18,
+          "missing": 0,
+          "invalid": 0,
+          "complete": true
+        },
+        "ListCost": {
+          "sum_valid": "0E-11",
+          "valid": 18,
+          "missing": 0,
+          "invalid": 0,
+          "complete": true
+        },
+        "ContractedCost": {
+          "sum_valid": null,
+          "valid": 0,
+          "missing": 18,
+          "invalid": 0,
+          "complete": false
+        }
+      },
+      "differences": {
+        "ListCost_minus_EffectiveCost": {
+          "sum_valid": "0E-11",
+          "valid": 18,
+          "missing": 0,
+          "invalid": 0,
+          "complete": true
+        },
+        "BilledCost_minus_EffectiveCost": {
+          "sum_valid": "0E-11",
+          "valid": 18,
+          "missing": 0,
+          "invalid": 0,
+          "complete": true
+        }
+      }
+    },
+    {
+      "provider": "Oracle",
+      "currency": "USD",
+      "billing_period_start": "2024-09-01 00:00:00",
+      "billing_period_end": "2024-10-01 00:00:00",
+      "category": "Adjustment",
+      "records": 12740,
+      "costs": {
+        "BilledCost": {
+          "sum_valid": "0E-11",
+          "valid": 12740,
+          "missing": 0,
+          "invalid": 0,
+          "complete": true
+        },
+        "EffectiveCost": {
+          "sum_valid": "0E-11",
+          "valid": 12740,
+          "missing": 0,
+          "invalid": 0,
+          "complete": true
+        },
+        "ListCost": {
+          "sum_valid": "0E-11",
+          "valid": 12740,
+          "missing": 0,
+          "invalid": 0,
+          "complete": true
+        },
+        "ContractedCost": {
+          "sum_valid": null,
+          "valid": 0,
+          "missing": 12740,
+          "invalid": 0,
+          "complete": false
+        }
+      },
+      "differences": {
+        "ListCost_minus_EffectiveCost": {
+          "sum_valid": "0E-11",
+          "valid": 12740,
+          "missing": 0,
+          "invalid": 0,
+          "complete": true
+        },
+        "BilledCost_minus_EffectiveCost": {
+          "sum_valid": "0E-11",
+          "valid": 12740,
+          "missing": 0,
+          "invalid": 0,
+          "complete": true
+        }
+      }
+    },
+    {
+      "provider": "Oracle",
+      "currency": "USD",
+      "billing_period_start": "2024-09-01 00:00:00",
+      "billing_period_end": "2024-10-01 00:00:00",
+      "category": "Usage",
+      "records": 21426,
+      "costs": {
+        "BilledCost": {
+          "sum_valid": "1030.77422247492",
+          "valid": 21426,
+          "missing": 0,
+          "invalid": 0,
+          "complete": true
+        },
+        "EffectiveCost": {
+          "sum_valid": "850.00000000000",
+          "valid": 21426,
+          "missing": 0,
+          "invalid": 0,
+          "complete": true
+        },
+        "ListCost": {
+          "sum_valid": "384.60141691668",
+          "valid": 21188,
+          "missing": 238,
+          "invalid": 0,
+          "complete": false
+        },
+        "ContractedCost": {
+          "sum_valid": null,
+          "valid": 0,
+          "missing": 21426,
+          "invalid": 0,
+          "complete": false
+        }
+      },
+      "differences": {
+        "ListCost_minus_EffectiveCost": {
+          "sum_valid": "-465.39858308332",
+          "valid": 21188,
+          "missing": 238,
+          "invalid": 0,
+          "complete": false
+        },
+        "BilledCost_minus_EffectiveCost": {
+          "sum_valid": "180.77422247492",
+          "valid": 21426,
+          "missing": 0,
+          "invalid": 0,
+          "complete": true
+        }
+      }
+    },
+    {
+      "provider": "Oracle",
+      "currency": "USD",
+      "billing_period_start": "2024-10-01 00:00:00",
+      "billing_period_end": "2024-11-01 00:00:00",
+      "category": "Usage",
+      "records": 2023,
+      "costs": {
+        "BilledCost": {
+          "sum_valid": "96.81567243746",
+          "valid": 2023,
+          "missing": 0,
+          "invalid": 0,
+          "complete": true
+        },
+        "EffectiveCost": {
+          "sum_valid": "75.00000000000",
+          "valid": 2023,
+          "missing": 0,
+          "invalid": 0,
+          "complete": true
+        },
+        "ListCost": {
+          "sum_valid": "43.08837243738",
+          "valid": 2002,
+          "missing": 21,
+          "invalid": 0,
+          "complete": false
+        },
+        "ContractedCost": {
+          "sum_valid": null,
+          "valid": 0,
+          "missing": 2023,
+          "invalid": 0,
+          "complete": false
+        }
+      },
+      "differences": {
+        "ListCost_minus_EffectiveCost": {
+          "sum_valid": "-31.91162756262",
+          "valid": 2002,
+          "missing": 21,
+          "invalid": 0,
+          "complete": false
+        },
+        "BilledCost_minus_EffectiveCost": {
+          "sum_valid": "21.81567243746",
+          "valid": 2023,
+          "missing": 0,
+          "invalid": 0,
+          "complete": true
+        }
+      }
+    }
+  ],
+  "by_tags": [
+    {
+      "provider": "AWS",
+      "currency": "USD",
+      "billing_period_start": "2024-09-01 00:00:00",
+      "billing_period_end": "2024-10-01 00:00:00",
+      "tag_status": "missing",
+      "records": 1732141,
+      "costs": {
+        "BilledCost": {
+          "sum_valid": "-71826.50959447570",
+          "valid": 1732141,
+          "missing": 0,
+          "invalid": 0,
+          "complete": true
+        },
+        "EffectiveCost": {
+          "sum_valid": "-76273.72000000000",
+          "valid": 1732141,
+          "missing": 0,
+          "invalid": 0,
+          "complete": true
+        },
+        "ListCost": {
+          "sum_valid": "-71769.84635445790",
+          "valid": 1732141,
+          "missing": 0,
+          "invalid": 0,
+          "complete": true
+        },
+        "ContractedCost": {
+          "sum_valid": "-76138.72000000000",
+          "valid": 1732141,
+          "missing": 0,
+          "invalid": 0,
+          "complete": true
+        }
+      },
+      "differences": {
+        "ListCost_minus_EffectiveCost": {
+          "sum_valid": "4503.87364554210",
+          "valid": 1732141,
+          "missing": 0,
+          "invalid": 0,
+          "complete": true
+        },
+        "BilledCost_minus_EffectiveCost": {
+          "sum_valid": "4447.21040552430",
+          "valid": 1732141,
+          "missing": 0,
+          "invalid": 0,
+          "complete": true
+        }
+      }
+    },
+    {
+      "provider": "AWS",
+      "currency": "USD",
+      "billing_period_start": "2024-09-01 00:00:00",
+      "billing_period_end": "2024-10-01 00:00:00",
+      "tag_status": "text_present",
+      "records": 3449195,
+      "costs": {
+        "BilledCost": {
+          "sum_valid": "102971.43701726520",
+          "valid": 3449195,
+          "missing": 0,
+          "invalid": 0,
+          "complete": true
+        },
+        "EffectiveCost": {
+          "sum_valid": "78266.00000000000",
+          "valid": 3449195,
+          "missing": 0,
+          "invalid": 0,
+          "complete": true
+        },
+        "ListCost": {
+          "sum_valid": "105546.88103991690",
+          "valid": 3449195,
+          "missing": 0,
+          "invalid": 0,
+          "complete": true
+        },
+        "ContractedCost": {
+          "sum_valid": "78696.00000000000",
+          "valid": 3449195,
+          "missing": 0,
+          "invalid": 0,
+          "complete": true
+        }
+      },
+      "differences": {
+        "ListCost_minus_EffectiveCost": {
+          "sum_valid": "27280.88103991690",
+          "valid": 3449195,
+          "missing": 0,
+          "invalid": 0,
+          "complete": true
+        },
+        "BilledCost_minus_EffectiveCost": {
+          "sum_valid": "24705.43701726520",
+          "valid": 3449195,
+          "missing": 0,
+          "invalid": 0,
+          "complete": true
+        }
+      }
+    },
+    {
+      "provider": "Google Cloud",
+      "currency": "USD",
+      "billing_period_start": "2024-03-01 08:00:00",
+      "billing_period_end": "2024-03-31 07:00:00",
+      "tag_status": "missing",
+      "records": 89,
+      "costs": {
+        "BilledCost": {
+          "sum_valid": "2.21611700000",
+          "valid": 89,
+          "missing": 0,
+          "invalid": 0,
+          "complete": true
+        },
+        "EffectiveCost": {
+          "sum_valid": "0E-11",
+          "valid": 89,
+          "missing": 0,
+          "invalid": 0,
+          "complete": true
+        },
+        "ListCost": {
+          "sum_valid": "2.21611700000",
+          "valid": 89,
+          "missing": 0,
+          "invalid": 0,
+          "complete": true
+        },
+        "ContractedCost": {
+          "sum_valid": "0E-11",
+          "valid": 89,
+          "missing": 0,
+          "invalid": 0,
+          "complete": true
+        }
+      },
+      "differences": {
+        "ListCost_minus_EffectiveCost": {
+          "sum_valid": "2.21611700000",
+          "valid": 89,
+          "missing": 0,
+          "invalid": 0,
+          "complete": true
+        },
+        "BilledCost_minus_EffectiveCost": {
+          "sum_valid": "2.21611700000",
+          "valid": 89,
+          "missing": 0,
+          "invalid": 0,
+          "complete": true
+        }
+      }
+    },
+    {
+      "provider": "Google Cloud",
+      "currency": "USD",
+      "billing_period_start": "2024-03-01 08:00:00",
+      "billing_period_end": "2024-03-31 07:00:00",
+      "tag_status": "text_present",
+      "records": 26,
+      "costs": {
+        "BilledCost": {
+          "sum_valid": "0.89240900000",
+          "valid": 26,
+          "missing": 0,
+          "invalid": 0,
+          "complete": true
+        },
+        "EffectiveCost": {
+          "sum_valid": "0E-11",
+          "valid": 26,
+          "missing": 0,
+          "invalid": 0,
+          "complete": true
+        },
+        "ListCost": {
+          "sum_valid": "0.89240900000",
+          "valid": 26,
+          "missing": 0,
+          "invalid": 0,
+          "complete": true
+        },
+        "ContractedCost": {
+          "sum_valid": "0E-11",
+          "valid": 26,
+          "missing": 0,
+          "invalid": 0,
+          "complete": true
+        }
+      },
+      "differences": {
+        "ListCost_minus_EffectiveCost": {
+          "sum_valid": "0.89240900000",
+          "valid": 26,
+          "missing": 0,
+          "invalid": 0,
+          "complete": true
+        },
+        "BilledCost_minus_EffectiveCost": {
+          "sum_valid": "0.89240900000",
+          "valid": 26,
+          "missing": 0,
+          "invalid": 0,
+          "complete": true
+        }
+      }
+    },
+    {
+      "provider": "Microsoft",
+      "currency": "USD",
+      "billing_period_start": "2024-09-01 00:00:00",
+      "billing_period_end": "2024-10-01 00:00:00",
+      "tag_status": "missing",
+      "records": 3860,
+      "costs": {
+        "BilledCost": {
+          "sum_valid": "41886.52662421744",
+          "valid": 3860,
+          "missing": 0,
+          "invalid": 0,
+          "complete": true
+        },
+        "EffectiveCost": {
+          "sum_valid": "41941.22688286935",
+          "valid": 3860,
+          "missing": 0,
+          "invalid": 0,
+          "complete": true
+        },
+        "ListCost": {
+          "sum_valid": "41845.24662421744",
+          "valid": 3860,
+          "missing": 0,
+          "invalid": 0,
+          "complete": true
+        },
+        "ContractedCost": {
+          "sum_valid": "41843.22171678032",
+          "valid": 3860,
+          "missing": 0,
+          "invalid": 0,
+          "complete": true
+        }
+      },
+      "differences": {
+        "ListCost_minus_EffectiveCost": {
+          "sum_valid": "-95.98025865191",
+          "valid": 3860,
+          "missing": 0,
+          "invalid": 0,
+          "complete": true
+        },
+        "BilledCost_minus_EffectiveCost": {
+          "sum_valid": "-54.70025865191",
+          "valid": 3860,
+          "missing": 0,
+          "invalid": 0,
+          "complete": true
+        }
+      }
+    },
+    {
+      "provider": "Microsoft",
+      "currency": "USD",
+      "billing_period_start": "2024-09-01 00:00:00",
+      "billing_period_end": "2024-10-01 00:00:00",
+      "tag_status": "text_present",
+      "records": 266632,
+      "costs": {
+        "BilledCost": {
+          "sum_valid": "28959.56157898812",
+          "valid": 266632,
+          "missing": 0,
+          "invalid": 0,
+          "complete": true
+        },
+        "EffectiveCost": {
+          "sum_valid": "30064.93052374274",
+          "valid": 266632,
+          "missing": 0,
+          "invalid": 0,
+          "complete": true
+        },
+        "ListCost": {
+          "sum_valid": "28963.04257492414",
+          "valid": 266632,
+          "missing": 0,
+          "invalid": 0,
+          "complete": true
+        },
+        "ContractedCost": {
+          "sum_valid": "28947.96001476586",
+          "valid": 266632,
+          "missing": 0,
+          "invalid": 0,
+          "complete": true
+        }
+      },
+      "differences": {
+        "ListCost_minus_EffectiveCost": {
+          "sum_valid": "-1101.88794881860",
+          "valid": 266632,
+          "missing": 0,
+          "invalid": 0,
+          "complete": true
+        },
+        "BilledCost_minus_EffectiveCost": {
+          "sum_valid": "-1105.36894475462",
+          "valid": 266632,
+          "missing": 0,
+          "invalid": 0,
+          "complete": true
+        }
+      }
+    },
+    {
+      "provider": "Oracle",
+      "currency": "UNKNOWN_CURRENCY",
+      "billing_period_start": "2024-09-01 00:00:00",
+      "billing_period_end": "2024-10-01 00:00:00",
+      "tag_status": "text_present",
+      "records": 209,
+      "costs": {
+        "BilledCost": {
+          "sum_valid": "0E-11",
+          "valid": 209,
+          "missing": 0,
+          "invalid": 0,
+          "complete": true
+        },
+        "EffectiveCost": {
+          "sum_valid": "0E-11",
+          "valid": 209,
+          "missing": 0,
+          "invalid": 0,
+          "complete": true
+        },
+        "ListCost": {
+          "sum_valid": "0E-11",
+          "valid": 209,
+          "missing": 0,
+          "invalid": 0,
+          "complete": true
+        },
+        "ContractedCost": {
+          "sum_valid": null,
+          "valid": 0,
+          "missing": 209,
+          "invalid": 0,
+          "complete": false
+        }
+      },
+      "differences": {
+        "ListCost_minus_EffectiveCost": {
+          "sum_valid": "0E-11",
+          "valid": 209,
+          "missing": 0,
+          "invalid": 0,
+          "complete": true
+        },
+        "BilledCost_minus_EffectiveCost": {
+          "sum_valid": "0E-11",
+          "valid": 209,
+          "missing": 0,
+          "invalid": 0,
+          "complete": true
+        }
+      }
+    },
+    {
+      "provider": "Oracle",
+      "currency": "UNKNOWN_CURRENCY",
+      "billing_period_start": "2024-10-01 00:00:00",
+      "billing_period_end": "2024-11-01 00:00:00",
+      "tag_status": "text_present",
+      "records": 18,
+      "costs": {
+        "BilledCost": {
+          "sum_valid": "0E-11",
+          "valid": 18,
+          "missing": 0,
+          "invalid": 0,
+          "complete": true
+        },
+        "EffectiveCost": {
+          "sum_valid": "0E-11",
+          "valid": 18,
+          "missing": 0,
+          "invalid": 0,
+          "complete": true
+        },
+        "ListCost": {
+          "sum_valid": "0E-11",
+          "valid": 18,
+          "missing": 0,
+          "invalid": 0,
+          "complete": true
+        },
+        "ContractedCost": {
+          "sum_valid": null,
+          "valid": 0,
+          "missing": 18,
+          "invalid": 0,
+          "complete": false
+        }
+      },
+      "differences": {
+        "ListCost_minus_EffectiveCost": {
+          "sum_valid": "0E-11",
+          "valid": 18,
+          "missing": 0,
+          "invalid": 0,
+          "complete": true
+        },
+        "BilledCost_minus_EffectiveCost": {
+          "sum_valid": "0E-11",
+          "valid": 18,
+          "missing": 0,
+          "invalid": 0,
+          "complete": true
+        }
+      }
+    },
+    {
+      "provider": "Oracle",
+      "currency": "USD",
+      "billing_period_start": "2024-09-01 00:00:00",
+      "billing_period_end": "2024-10-01 00:00:00",
+      "tag_status": "text_present",
+      "records": 34166,
+      "costs": {
+        "BilledCost": {
+          "sum_valid": "1030.77422247492",
+          "valid": 34166,
+          "missing": 0,
+          "invalid": 0,
+          "complete": true
+        },
+        "EffectiveCost": {
+          "sum_valid": "850.00000000000",
+          "valid": 34166,
+          "missing": 0,
+          "invalid": 0,
+          "complete": true
+        },
+        "ListCost": {
+          "sum_valid": "384.60141691668",
+          "valid": 33928,
+          "missing": 238,
+          "invalid": 0,
+          "complete": false
+        },
+        "ContractedCost": {
+          "sum_valid": null,
+          "valid": 0,
+          "missing": 34166,
+          "invalid": 0,
+          "complete": false
+        }
+      },
+      "differences": {
+        "ListCost_minus_EffectiveCost": {
+          "sum_valid": "-465.39858308332",
+          "valid": 33928,
+          "missing": 238,
+          "invalid": 0,
+          "complete": false
+        },
+        "BilledCost_minus_EffectiveCost": {
+          "sum_valid": "180.77422247492",
+          "valid": 34166,
+          "missing": 0,
+          "invalid": 0,
+          "complete": true
+        }
+      }
+    },
+    {
+      "provider": "Oracle",
+      "currency": "USD",
+      "billing_period_start": "2024-10-01 00:00:00",
+      "billing_period_end": "2024-11-01 00:00:00",
+      "tag_status": "text_present",
+      "records": 2023,
+      "costs": {
+        "BilledCost": {
+          "sum_valid": "96.81567243746",
+          "valid": 2023,
+          "missing": 0,
+          "invalid": 0,
+          "complete": true
+        },
+        "EffectiveCost": {
+          "sum_valid": "75.00000000000",
+          "valid": 2023,
+          "missing": 0,
+          "invalid": 0,
+          "complete": true
+        },
+        "ListCost": {
+          "sum_valid": "43.08837243738",
+          "valid": 2002,
+          "missing": 21,
+          "invalid": 0,
+          "complete": false
+        },
+        "ContractedCost": {
+          "sum_valid": null,
+          "valid": 0,
+          "missing": 2023,
+          "invalid": 0,
+          "complete": false
+        }
+      },
+      "differences": {
+        "ListCost_minus_EffectiveCost": {
+          "sum_valid": "-31.91162756262",
+          "valid": 2002,
+          "missing": 21,
+          "invalid": 0,
+          "complete": false
+        },
+        "BilledCost_minus_EffectiveCost": {
+          "sum_valid": "21.81567243746",
+          "valid": 2023,
+          "missing": 0,
+          "invalid": 0,
+          "complete": true
+        }
+      }
+    }
+  ],
+  "elapsed_seconds": 88.66
+}
